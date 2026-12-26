@@ -41,4 +41,3 @@ permalink: /echo-of-the-summer/
 形はなくても音は届くから
 ずっと響き合うから
 
-<iframe allow="autoplay *; encrypted-media *;" frameborder="0" height="150" style="width:100%;max-width:660px;overflow:hidden;background:transparent;" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" src="https://embed.music.apple.com/jp/album/echo-of-the-summer/1892881846?i=6762095940"></iframe>
